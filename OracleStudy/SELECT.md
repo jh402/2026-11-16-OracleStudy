@@ -12,7 +12,8 @@ FROM 테이블이름
 [ORDER BY 속성이름 [ASC|DESC]]
 ```
 
-## WHERE
+## WHERE절
+
 
 ## GROUP BY
 
