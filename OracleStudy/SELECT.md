@@ -60,8 +60,8 @@ GROUP BY절을 사용하면 같은 속성값끼리 그룹을 만들 수 있다.
 **주의**<br>
 GROUP BY로 튜플을 그룹으로 묶은 후 SELECT절에는 GROUP BY에서 사용한 속성과 집계 함수만 나와야 한다.
 
-## HAVING
+## HAVING절
+- GROUP BY절의 결과를 나타내는 그룹을 제한하는 역할
+- HAVING의 조건에는 집계 함수가 사용되어야 한다.
 
-
-
-## ORDER BY
+## ORDER BY절
