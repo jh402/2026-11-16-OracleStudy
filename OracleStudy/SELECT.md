@@ -52,9 +52,13 @@ FROM Customer
 WHERE rownum<=2;
 ```
 
-## GROUP BY
+## GROUP BY절
+GROUP BY절을 사용하면 같은 속성값끼리 그룹을 만들 수 있다.
+
 [집계함수](내장함수.md) : 집계하기 위해서 GROUP BY문을 사용하고 구체적인 집계 내용은 집계함수 사용
 
+**주의**
+GROUP BY로 튜플을 그룹으로 묶은 후 SELECT절에는 GROUP BY에서 사용한 속성과 집계 함수만 나와야 한다.
 
 ## HAVING
 
