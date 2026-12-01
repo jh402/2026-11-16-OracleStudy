@@ -51,7 +51,9 @@ SELECT rownum AS "순번", custid, name, phone
 FROM Customer
 WHERE rownum<=2;
 ```
+
 ## GROUP BY
+[집계함수](../OracleStudy/집계함수.md):집계된 정보가 필요할 때 집계함수 사용
 
 ## HAVING
 
