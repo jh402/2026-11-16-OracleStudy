@@ -21,7 +21,12 @@ FROM 테이블이름
 
 |술어|연산자|
 |---|---|
-|비교|=, <>, <, <=, >, >=|
+|비교|=, <>, !=, ^=, <, <=, >, >=|
+|범위|BETWEEN 숫자 AND 숫자|
+|집합|IN, NOT IN|
+|패턴|LIKE|
+|NULL|IS NULL, IS NOT NULL|
+|복합조건|AND, OR, NOT|
 
 ## GROUP BY
 
