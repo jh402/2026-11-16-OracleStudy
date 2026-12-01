@@ -28,8 +28,16 @@ FROM 테이블이름
 |NULL|IS NULL, IS NOT NULL|
 |복합조건|AND, OR, NOT|
 
+- <>, !=, ^= 세 연산자 모두 같은 의미지만 <>사용을 권장
 
-
+**rownum**
+오라클 내부적으로 생성되는 가상 컬럼으로 SQL 조회 결과의 순번을 나타낸다.
+```
+--고객 목록에서 고객번호, 이름, 전화번호를 앞의 두 명만 보이기
+SELECT rownum AS "순번", custid, name, phone
+FROM Customer
+WHERE rownum<=2;
+```
 ## GROUP BY
 
 ## HAVING
