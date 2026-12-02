@@ -7,3 +7,4 @@
 6. [DML](OracleStudy/DML.md)
 7. [VIEW](OracleStudy/VIEW.md)
 8. [SEQUENCE](OracleStudy/SEQUENCE.md)
+9. [SYNONYM](OracleStudy/SYNONYM.md)
