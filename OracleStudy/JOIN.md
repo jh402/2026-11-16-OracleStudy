@@ -13,9 +13,8 @@
 - RIGHT OUTER JOIN: 두 테이블의 공통 데이터와 오른쪽 테이블의 모든 데이터를 가져온다.
 - FULL OUTER JOIN: 양쪽 테이블의 모든 데이터를 가져온다.
 
-# INNER JOIN
-
-## EQUI JOIN(동일한 값 연결)
+## INNER JOIN
+### EQUI JOIN(동일한 값 연결)
 같은 값으로 테이블을 연결한다.
 
 ```sql
@@ -24,7 +23,7 @@ FROM 테이블1 INNER JOIN 테이블2
 ON 테이블1.컬럼명=테이블2.컬럼명;
 ```
 
-## NON-EQUI JOIN(범위 조건)
+### NON-EQUI JOIN(범위 조건)
 범위를 이용하여 테이블을 연결한다.
 
 ```sql
