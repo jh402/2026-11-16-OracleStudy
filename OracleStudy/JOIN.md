@@ -16,6 +16,17 @@
 # INNER JOIN
 
 ## EQUI JOIN(동일한 값 연결)
+같은 값으로 테이블을 연결한다.
 ```sql
-SELECT * FROM 테이블1 INNER JOIN 테이블2 ON 테이블1.컬럼명=테이블2.컬럼명;
+SELECT * 
+FROM 테이블1 INNER JOIN 테이블2
+ON 테이블1.컬럼명=테이블2.컬럼명;
+```
+
+## NON-EQUI JOIN(범위 조건)
+범위를 이용하여 테이블을 연결한다.
+```sql
+SELECT *
+FROM 테이블1 INNER JOIN 테이블2
+ON 테이블1.컬럼명 BETWEEN 테이블2.컬럼명1 AND 테이블2.컬럼명2;
 ```
