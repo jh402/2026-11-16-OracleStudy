@@ -7,6 +7,9 @@
 - 시퀀스명은 보통 'table명_컬럼명_seq' 와 같이 작성
 
 ## 생성
+**옵션**
+
+
 
 ```sql
 CREATE SEQUENCE emp_no_seq
