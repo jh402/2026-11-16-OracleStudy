@@ -75,6 +75,8 @@ SELECT * FROM 테이블1, 테이블2
 ON 테이블1.컬럼명(+)=테이블2.컬럼명;
 ```
 ## FULL OUTER JOIN
+양쪽 테이블의 모든 데이터를 가져온다.
+
 ANSI 조인
 ```sql
 SELECT * FROM 테이블1 FULL OUTER JOIN 테이블2
