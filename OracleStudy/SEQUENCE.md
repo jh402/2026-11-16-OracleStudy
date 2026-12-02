@@ -24,5 +24,5 @@ CREATE SEQUENCE 시퀀스명
 [MAXVALUE 최댓값]
 [MINVALUE 최솟값]
 [CYCLE | NOCYCLE]
-[CACHE 캐시크기 | NOCACHE]
+[CACHE 캐시크기 | NOCACHE];
 ```
