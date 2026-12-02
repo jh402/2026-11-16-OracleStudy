@@ -18,9 +18,9 @@ SELECT문을 저장한 가상 테이블
 |용도|특정 컬럼 조회|여러 테이블 통합|한 번만 사용|
 
 ## 옵션
-`CREATE OR REPLACE VIEW` : 없으면 VIEW 생성, 있으면 덮어쓰기<br>
-`WITH CHECK OPTION` : 해당 VIEW에 DML 사용 가능<br>
-`WITH READ ONLY` : 해당 VIEW에 DML 사용 불가, 읽기 전용<br>
+- `CREATE OR REPLACE VIEW` : 없으면 VIEW 생성, 있으면 덮어쓰기
+- `WITH CHECK OPTION` : 해당 VIEW에 DML 사용 가능
+- `WITH READ ONLY` : 해당 VIEW에 DML 사용 불가, 읽기 전용
 
 VIEW 문법
 ```sql
