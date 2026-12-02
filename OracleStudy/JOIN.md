@@ -47,4 +47,19 @@ SELECT *
 FROM 테이블1, 테이블2
 WHERE 테이블1.컬럼명 BETWEEN 테이블2.컬럼명1 AND 테이블2.컬럼명2;
 ```
-## LEFT OUTER JOIN/RIGHT OUTER JOIN
+## LEFT OUTER JOIN
+왼쪽 테이블의 모든 데이터를 가져온다.
+
+
+## RIGHT OUTER JOIN
+오른쪽 테이블의 모든 데이터를 가져온다.
+
+## FULL OUTER JOIN
+ANSI 조인
+```sql
+SELECT *
+FROM 테이블1 FULL OUTER JOIN 테이블2
+ON 테이블1.컬럼명=테이블2.컬럼명;
+```
+
+오라클 조인은 FULL OUTER JOIN이 없다.
