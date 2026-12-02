@@ -17,19 +17,34 @@
 ### EQUI JOIN(동일한 값 연결)
 같은 값으로 테이블을 연결한다.
 
+ANSI 조인
 ```sql
 SELECT * 
 FROM 테이블1 INNER JOIN 테이블2
 ON 테이블1.컬럼명=테이블2.컬럼명;
 ```
 
+오라클 조인
+```sql
+SELECT * 
+FROM 테이블1, 테이블2
+WHERE 테이블1.컬럼명=테이블2.컬럼명;
+```
+
 ### NON-EQUI JOIN(범위 조건)
 범위를 이용하여 테이블을 연결한다.
 
+ANSI 조인
 ```sql
 SELECT *
 FROM 테이블1 INNER JOIN 테이블2
 ON 테이블1.컬럼명 BETWEEN 테이블2.컬럼명1 AND 테이블2.컬럼명2;
 ```
 
+오라클 조인
+```sql
+SELECT * 
+FROM 테이블1, 테이블2
+WHERE 테이블1.컬럼명 BETWEEN 테이블2.컬럼명1 AND 테이블2.컬럼명2;
+```
 ## LEFT OUTER JOIN/RIGHT OUTER JOIN
