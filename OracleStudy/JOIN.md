@@ -1,3 +1,21 @@
 [OracleStudy](../README.md)
 
 # JOIN
+두 개 이상의 테이블을 공통된 컬럼으로 연결하여 데이터를 조회하는 방법
+
+- 관련한 데이터를 한 번에 조회
+- 중복 데이터 방지
+- 테이블 간 관계 활용
+
+# 종류
+- INNER JOIN: 두 테이블의 공통 데이터만 가져온다.
+- LEFT OUTER JOIN: 두 테이블의 공통 데이터와 왼쪽 테이블의 모든 데이터를 가져온다.
+- RIGHT OUTER JOIN: 두 테이블의 공통 데이터와 오른쪽 테이블의 모든 데이터를 가져온다.
+- FULL OUTER JOIN: 양쪽 테이블의 모든 데이터를 가져온다.
+
+# INNER JOIN
+
+## EQUI JOIN(동일한 값 연결)
+```sql
+SELECT * FROM 테이블1 INNER JOIN 테이블2 ON 테이블1.컬럼명=테이블2.컬럼명;
+```
