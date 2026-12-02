@@ -15,8 +15,7 @@ FROM 테이블이름
 [HAVING 검색조건]
 [ORDER BY 속성이름 [ASC|DESC]]
 ```
-**DISTINCT**<br>
-DISTINCT 키워드 사용하면 중복을 제거할 수 있다.
+- `DISTINCT`: 중복을 제거할 수 있다.
 
 ## WHERE절
 조건에 맞는 검색을 할 때 사용
