@@ -17,7 +17,13 @@ SELECT문을 저장한 가상 테이블
 |함수|제한적|O|O|
 |용도|특정 컬럼 조회|여러 테이블 통합|한 번만 사용|
 
-## 뷰 생성
+## 옵션
+
+`CREATE OR REPLACE VIEW` : 없으면 VIEW 생성, 있으면 덮어쓰기
+`WITH CHECK OPTION` : 해당 VIEW에 DML 사용 가능
+`WITH READ ONLY` : 해당 VIEW에 DML 사용 불가, 읽기 전용
+
+VIEW 문법
 ```sql
-CREATE VIEW view_name AS SELECT문
+CREATE [OR REPLACE VIEW] view_name AS SELECT문 [WITH CHECK OPTION|WITH READ ONLY];
 ```
