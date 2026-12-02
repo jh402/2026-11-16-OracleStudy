@@ -19,5 +19,5 @@ SELECT문을 저장한 가상 테이블
 
 ## 뷰 생성
 ```sql
-CREATE VIEW view_name AS SELECT * FROM table_name;
+CREATE VIEW view_name AS SELECT문
 ```
