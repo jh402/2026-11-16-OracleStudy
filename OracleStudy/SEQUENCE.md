@@ -12,8 +12,8 @@
 - `INCREMENT BY`: 증가값
 - `MINVALUE`: 최소값
 - `MAXVALUE`: 최댓값
-- `CYCLE`: `MAXVALUE` 도달 후 `MINVALUE`로 돌아감
-- `NOCYCLE`: `MAXVALUE` 도달 후 증가하면 오류
+- `CYCLE`: MAXVALUE 도달 후 MINVALUE로 돌아감
+- `NOCYCLE`: MAXVALUE 도달 후 증가하면 오류
 - `CACHE`: 시퀀스 번호를 메모리에 일부 저장
 - `NOCACHE`: 미리 저장하지 않고 사용
 
