@@ -43,3 +43,9 @@ CREATE SEQUENCE 시퀀스명
 SELECT 시퀀스명.nextval FROM 테이블명;
 SELECT 시퀀스명.currval FROM 테이블명;
 ```
+
+## 시퀀스 수정
+아래 명령문을 통해 옵션을 변경할 수 있다.
+```sql
+ALTER SEQUENCE 시퀀스명 옵션;
+```
