@@ -4,7 +4,7 @@
 3. [내장함수](OracleStudy/내장함수.md)
 4. [JOIN](OracleStudy/JOIN.md)
 5. [서브쿼리](OracleStudy/서브쿼리.md)
-6. [DML](OracleStudy/DML.md)
+6. [DDL](OracleStudy/DDL.md)
 7. [VIEW](OracleStudy/VIEW.md)
 8. [SEQUENCE](OracleStudy/SEQUENCE.md)
 9. [SYNONYM](OracleStudy/SYNONYM.md)
