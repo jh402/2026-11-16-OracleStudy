@@ -44,7 +44,7 @@ CONSTRAINT를 사용하여 제약조건 이름을 지정
 
 제약 조건 이름은 보통 '테이블명_컬럼명_제약조건약자' 로 작성한다.
 
-제약조건 약자
+**제약조건 약자**
 - nn : NOT NULL
 - pk : PRIMARY KEY
 - fk : FOREIGN KEY
