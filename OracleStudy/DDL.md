@@ -7,6 +7,15 @@
 - ALTER문: 구조 변경
 - DROP문: 구조를 삭제
 ## CREATE
+```sql
+CREATE TABLE 테이블명(
+  속성이름 데이터타입
+    [NULL|NOT NULL|UNIQUE|DEFAULT 기본값|CHECK 기본조건]
+    [PRIMARY KEY 속성이름(들)]
+    [FOREIGN KEY 속성이름 REFERENCES 테이블이름(속성이름)]
+    [ON DELETE [CASCADE|SET NULL]]
+);
+```
 테이블명, 컬럼명 식별자는 문자로 시작(알파벳, 한글)
 알파벳은 대소문자 구분x
 한글은 운영체제에서 한글 읽는 방법이 틀리다(깨질 수 있음)
