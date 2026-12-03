@@ -69,3 +69,19 @@ CREATE TABLE 테이블명(
   CONSTRAINT 테이블명_컬럼명2_fk FOREIGN KEY(컬럼명2) REFERENCES 참조테이블명(컬럼명)
 );
 ```
+
+## ALTER
+생성된 테이블의 컬럼과 컬럼에 관한 제약을 변경하며 기본키 및 외래키를 변경
+
+컬럼을 추가하거나 데이터 타입을 변경하거나 제거할 때
+```sql
+ALTER TABLE 테이블명 ADD 컬럼명 데이터타입;--컬럼 추가
+ALTER TABLE 테이블명 MODIFY 컬럼명 데이터타입;--데이터타입 변경
+ALTER TABLE 테이블명 DROP COLUMN 컬럼명;--컬럼 제거
+```
+
+제약조건 변경
+```sql
+ALTER TABLE 테이블명 ADD CONSTRAINT 제약조건이름 PRIMARY KEY(컬럼명);
+ALTER TABLE 테이블명 MODIFY 컬럼명 CONSTRAINT 제약조건이름 제약조건;
+```
