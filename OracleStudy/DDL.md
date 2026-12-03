@@ -79,10 +79,9 @@ ALTER TABLE 테이블명 MODIFY 컬럼명 데이터타입;--데이터타입 변�
 ALTER TABLE 테이블명 DROP COLUMN 컬럼명;--컬럼 제거
 ```
 
-제약조건 변경
+기본키로 변경할 때는 ADD를 사용
 ```sql
 ALTER TABLE 테이블명 ADD CONSTRAINT 제약조건이름 PRIMARY KEY(컬럼명);
-ALTER TABLE 테이블명 MODIFY 컬럼명 CONSTRAINT 제약조건이름 제약조건;
 ```
 
 ## DROP
