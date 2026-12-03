@@ -44,14 +44,27 @@ CONSTRAINT를 사용하여 제약조건 이름을 지정
 
 제약 조건 이름은 보통 '테이블명_컬럼명_제약조건약자' 로 작성한다.
 
+이름이 중복되지 않게 하기 위함이다.
+
 **제약조건 약자**
 - nn : NOT NULL
 - pk : PRIMARY KEY
 - fk : FOREIGN KEY
 - ck : CHECK
 - uk : UNIQUE
+
 ```sql
 CREATE TABLE 테이블명(
   컬럼명 데이터타입 CONSTRAINT 테이블명_컬럼명_제약조건약자 제약조건
+);
+```
+
+PRIMARY KEY나 FOREIGN KEY는 보통 아래와 같이 작성한다.
+```sql
+CREATE TABLE 테이블명(
+  컬럼명1 데이터타입,
+  컬럼명2 데이터타입,
+  CONSTRAINT 테이블명_컬럼명1_pk PRIMARY KEY(컬럼명1), 
+  CONSTRAINT 테이블명_컬럼명2_fk FOREIGN KEY(컬럼명2) REFERENCES 참조테이블명(컬럼명)
 );
 ```
