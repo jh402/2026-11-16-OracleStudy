@@ -8,3 +8,4 @@
 7. [VIEW](OracleStudy/VIEW.md)
 8. [SEQUENCE](OracleStudy/SEQUENCE.md)
 9. [SYNONYM](OracleStudy/SYNONYM.md)
+10. [INDEX](OracleStudy/INDEX.md)
