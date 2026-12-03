@@ -3,10 +3,9 @@
 # DDL
 데이터를 저장할 테이블의 구조를 만드는 명령
 
-- CREATE문: 구조 만들기
-- ALTER문: 구조 변경
-- DROP문: 구조를 삭제
 ## CREATE
+데이터베이스 객체를 만들 때 사용하는 명령어
+
 ```sql
 CREATE TABLE 테이블명(
   속성이름 데이터타입
@@ -71,7 +70,7 @@ CREATE TABLE 테이블명(
 ```
 
 ## ALTER
-생성된 테이블의 컬럼과 컬럼에 관한 제약을 변경하며 기본키 및 외래키를 변경
+데이터베이스 객체의 구조를 변경할 때 사용하는 명령
 
 컬럼을 추가하거나 데이터 타입을 변경하거나 제거할 때
 ```sql
@@ -85,3 +84,13 @@ ALTER TABLE 테이블명 DROP COLUMN 컬럼명;--컬럼 제거
 ALTER TABLE 테이블명 ADD CONSTRAINT 제약조건이름 PRIMARY KEY(컬럼명);
 ALTER TABLE 테이블명 MODIFY 컬럼명 CONSTRAINT 제약조건이름 제약조건;
 ```
+
+## DROP
+데이터베이스 객체 자체를 삭제하는 명령어
+
+```sql
+DROP TABLE 테이블명;
+```
+
+**주의**
+DROP문은 테이블 구조와 데이터를 모두 삭제하므로 주의해야 한다.
