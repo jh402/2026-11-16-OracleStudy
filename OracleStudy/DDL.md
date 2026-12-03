@@ -1,4 +1,4 @@
-[OracleStudy](DML.md)
+[OracleStudy](../README.md)
 
 # DDL
 
