@@ -29,8 +29,18 @@
 - 조건 없이 전체 조회할 경우 인덱스 적용X
 
 ## INDEX 생성
-
+- `REVERSE` : 역순으로 인덱스 생성
+- `UNIQUE` : 테이블의 컬럼에 대해 중복이 없는 유일한 인덱스를 생성
 ```sql
 CREATE [REVERSE] [UNIQUE] INDEX 인덱스명
 ON 테이블명(컬럼명 [ASC|DESC] [, 컬럼명 [ASC|DESC][, ...]]);
+```
+
+## INDEX 재구성
+단편화 현상이 나타난 테이블에서 검색 시 성능 저하로 이어지므로 `REBUILD`를 사용하여 인덱스를 다시 생성
+
+**단편화** : 삭제된 레코드의 인덱스 값 자리가 비게 되는 상태
+```sql
+ALTER [REVERSE] [UNIQUE] INDEX 인덱스명
+[ON 테이블명(컬럼명 [ASC|DESC] [, 컬럼명 [ASC|DESC][, ...]])] REBUILD;
 ```
