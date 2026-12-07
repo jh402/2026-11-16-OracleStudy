@@ -8,7 +8,7 @@
 PL/SQL문을 블록화
 ```sql
 BEGIN
-  --SQL문
+  처리문장;
 END
 ```
 
@@ -16,12 +16,12 @@ END
 조건의 검사 결과에 따라 문장을 선택적으로 수행
 ```sql
 IF 조건 THEN
-  --SQL문
+  처리문장;
 [ELSIF 조건 THEN
-  --SQL문
+  처리문장;
 ...]
 [ELSE
-  --SQL문]
+  처리문장;]
 END IF;
 ```
 
@@ -33,7 +33,7 @@ counter 값이 범위 내에 있을 경우 FOR문의 블록 실행
 - counter가 cursor일 경우 cursor 갯수 만큼 반복
 ```sql
 FOR counter IN [REVERSE] counter LOOP
-  --SQL문
+  처리문장;
 END LOOP
 ```
 
@@ -41,7 +41,7 @@ END LOOP
 조건이 참일 경우 WHILE문의 블록 실행
 ```sql
 WHILE 조건 LOOP
-  SQL문
+  처리문장;
 END LOOP;
 ```
 
