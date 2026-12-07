@@ -113,10 +113,29 @@ END;
 
 ## 함수(Function)
 계산하고 결과를 반환하는 프로그램
+```sql
+CREATE OR REPLACE FUNCTION 함수명(매개변수)
+RETURN 데이터형
+IS
+  --선언부
+BEGIN
+  --구현부
+  RETURN 리턴값;
+END;
+/
+```
 
 ## 트리거(Trigger)
 특정 이벤트 발생 시 자동 실행
-
+```sql
+CREATE OR REPLACE TRIGGER 트리거명
+BEFORE|AFTER INSERT|UPDATE|DELETE문 테이블명
+EACH ROW
+  --선언부
+BEGIN
+  --구현부
+END;
+```
 ## 비교
 |구분|PROCEDURE|FUNCTION|TRIGGER|
 |---|---|---|---|
