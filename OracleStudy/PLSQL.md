@@ -128,8 +128,8 @@ END;
 ## 트리거(Trigger)
 특정 이벤트 발생 시 자동 실행
 
-`BEFORE` : 이벤트가 실제로 진행되기 직전에 작동
-`AFTER` : 이벤트가 완료된 후에 작동
+- `BEFORE` : 이벤트가 실제로 진행되기 직전에 작동
+- `AFTER` : 이벤트가 완료된 후에 작동
 
 ```sql
 CREATE OR REPLACE TRIGGER 트리거명
