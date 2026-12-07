@@ -17,11 +17,11 @@ END
 ```sql
 IF 조건 THEN
   SQL문
-\[ELSIF 조건 THEN
+[ELSIF 조건 THEN
   SQL문
-...\]
-\[ELSE
-  SQL문\]
+...]
+[ELSE
+  SQL문]
 END IF;
 ```
 
