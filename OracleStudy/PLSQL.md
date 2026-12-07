@@ -135,6 +135,7 @@ EACH ROW
 BEGIN
   --구현부
 END;
+/
 ```
 ## 비교
 |구분|PROCEDURE|FUNCTION|TRIGGER|
