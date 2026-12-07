@@ -16,15 +16,22 @@ END
 조건의 검사 결과에 따라 문장을 선택적으로 수행
 ```sql
 IF 조건 THEN
-  SQL문
+  --SQL문
 [ELSIF 조건 THEN
-  SQL문
+  --SQL문
 ...]
 [ELSE
-  SQL문]
+  --SQL문]
 END IF;
 ```
 
+### FOR
+
+```sql
+FOR counter IN [REVERSE] 1..9 LOOP
+  --SQL문
+END LOOP
+```
 
 ## 프로시저(procedure)
 여러 SQL을 묶어 처리하는 프로그램
