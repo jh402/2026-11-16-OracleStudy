@@ -3,19 +3,26 @@
 # PL/SQL
 데이터베이스 응용 프로그램을 작성하는데 사용하는 SQL전용 언어
 
-기본 문법
+## 제어문
+### BEGIN-END
+PL/SQL문을 블록화
 ```sql
-DECLARE
-  --선언부(변수 선언)
-  v_name VARCHAR2(30);
 BEGIN
-  --구현부
-EXCEPTION
-  --예외처리
-  WHEN OTHERS THEN --예외 발생 조건
-    DBMS_OUTPUT.PUT_LINE('오류 발생');--출력
-END;
-/
+  --SQL문
+END
+```
+
+### IF-ELSE
+조건의 검사 결과에 따라 문장을 선택적으로 수행
+``sql
+IF 조건 THEN
+  SQL문
+\[ELSIF 조건 THEN
+  SQL문
+...\]
+\[ELSE
+  SQL문\]
+END IF;
 ```
 
 
@@ -27,7 +34,8 @@ CREATE OR REPLACE PROCEDURE 프로시저명(매개변수)
 IS
   --선언부
 BEGIN
-  
+  --구현부
+  --
 END;
 /
 ```
