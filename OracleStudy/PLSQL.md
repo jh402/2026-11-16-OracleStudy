@@ -37,7 +37,21 @@ FOR counter IN [REVERSE] counter LOOP
 END LOOP
 ```
 
-## WHILE
+### WHILE
+조건이 참일 경우 WHILE문의 블록 실행
+```sql
+WHILE 조건 LOOP
+  SQL문
+END LOOP;
+```
+
+do~while
+```sql
+LOOP
+  처리문장;
+  EXIT WHEN 조건;
+END LOOP;
+```
 
 
 ## 프로시저(procedure)
