@@ -14,7 +14,7 @@ END
 
 ### IF-ELSE
 조건의 검사 결과에 따라 문장을 선택적으로 수행
-``sql
+```sql
 IF 조건 THEN
   SQL문
 \[ELSIF 조건 THEN
