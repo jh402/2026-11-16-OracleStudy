@@ -26,7 +26,7 @@ END;
 /
 ```
 
-### RECORD
+### 사용자 정의(RECORD)
 여러 개의 테이블이 연결되어 있을 때 사용
 ```sql
 DECLARE
@@ -35,11 +35,23 @@ DECLARE
     ...
   );
   --RECORD변수 선언
-  ed 레코드명;
+  레코드변수명 레코드명;
 BEGIN
 END;
 /
 ```
+
+### CURSOR
+row를 여러 개 저장
+```sql
+DECLARE
+  CURSOR 커서명 IS
+    SELECT문
+BEGIN
+END;
+/
+```
+
 
 ## 제어문
 ### IF-ELSE
