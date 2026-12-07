@@ -10,7 +10,7 @@ DECLARE
   v_name VARCHAR2(30);
 BEGIN
   --구현부
-  DBMS_OUTPUT.PUT_LINE('Hello PL/SQL');
+  DBMS_OUTPUT.PUT_LINE('Hello PL/SQL');--출력
 EXCEPTION
   --예외처리
   WHEN OTHERS THEN --예외 발생 조건
