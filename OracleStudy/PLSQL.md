@@ -3,15 +3,45 @@
 # PL/SQL
 데이터베이스 응용 프로그램을 작성하는데 사용하는 SQL전용 언어
 
-## 제어문
-### BEGIN-END
-PL/SQL문을 블록화
+## 변수
+### %TYPE
+실제 테이블의 컬럼 데이터형을 가져온다.
 ```sql
+DECLARE
+  변수명 테이블명.컬럼명%TYPE;
 BEGIN
-  처리문장;
-END
+  --구현부
+END;
+/
 ```
 
+### %ROWTYPE
+테이블의 있는 모든 컬럼의 데이터형을 읽어온다.
+```sql
+DECLARE
+  변수명 테이블명%ROWTYPE;
+BEGIN
+  --구현부
+END;
+/
+```
+
+### RECORD
+여러 개의 테이블이 연결되어 있을 때 사용
+```sql
+DECLARE
+  TYPE 레코드명 IS RECORD(
+    변수명 데이터타입;
+    ...
+  );
+  --RECORD변수 선언
+  ed 레코드명;
+BEGIN
+END;
+/
+```
+
+## 제어문
 ### IF-ELSE
 조건의 검사 결과에 따라 문장을 선택적으로 수행
 ```sql
@@ -34,7 +64,7 @@ counter 값이 범위 내에 있을 경우 FOR문의 블록 실행
 ```sql
 FOR counter IN [REVERSE] counter LOOP
   처리문장;
-END LOOP
+END LOOP;
 ```
 
 ### WHILE
@@ -57,13 +87,13 @@ END LOOP;
 ## 프로시저(procedure)
 여러 SQL을 묶어 처리하는 프로그램
 
+프로시저 형식
 ```sql
 CREATE OR REPLACE PROCEDURE 프로시저명(매개변수)
 IS
   --선언부
 BEGIN
   --구현부
-  --
 END;
 /
 ```
