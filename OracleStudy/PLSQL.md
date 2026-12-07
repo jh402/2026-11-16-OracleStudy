@@ -26,12 +26,19 @@ END IF;
 ```
 
 ### FOR
+counter 값이 범위 내에 있을 경우 FOR문의 블록 실행
 
+- counter가 1..9이면 1부터 9까지 반복
+- REVERSE는 counter 값이 감소
+- counter가 cursor일 경우 cursor 갯수 만큼 반복
 ```sql
-FOR counter IN [REVERSE] 1..9 LOOP
+FOR counter IN [REVERSE] counter LOOP
   --SQL문
 END LOOP
 ```
+
+## WHILE
+
 
 ## 프로시저(procedure)
 여러 SQL을 묶어 처리하는 프로그램
