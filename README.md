@@ -10,3 +10,4 @@
 9. [SYNONYM](OracleStudy/SYNONYM.md)
 10. [INDEX](OracleStudy/INDEX.md)
 11. [PL/SQL](OracleStudy/PLSQL.md)
+12. [데이터 모델링](OracleStudy/데이터모델링.md)
