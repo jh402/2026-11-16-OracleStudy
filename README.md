@@ -1,7 +1,7 @@
 # 2026-11-16-OracleStudy
 1. [데이터베이스](OracleStudy/데이터베이스.md)
 2. [SELECT문](OracleStudy/SELECT.md)
-3. [DCL](OracleStudy/DCL.md)
+3. [DML](OracleStudy/DML.md)
 4. [내장함수](OracleStudy/내장함수.md)
 5. [JOIN](OracleStudy/JOIN.md)
 6. [서브쿼리](OracleStudy/서브쿼리.md)
