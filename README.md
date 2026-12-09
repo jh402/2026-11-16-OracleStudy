@@ -12,3 +12,4 @@
 11. [INDEX](OracleStudy/INDEX.md)
 12. [PL/SQL](OracleStudy/PLSQL.md)
 13. [데이터 모델링](OracleStudy/데이터모델링.md)
+14. [정규화](OracleStudy/정규화.md)
