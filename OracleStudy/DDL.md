@@ -30,7 +30,7 @@ CREATE TABLE 테이블명(
 ### 제약조건
 - NOT NULL:반드시 입력값이 필요한 경우
 - UNIQUE:주로 후보키로 사용, NULL값을 허용, 중복 없는 값
-- PRIMARY KEY:기본키, 반드시 입력값, 중복 없는 값
+- PRIMARY KEY:기본키, 반드시 입력값, 중복 없는 값, 테이블당 하나를 권장
 - FOREIGN KEY: 다른 테이블 참조, 참조하는 테이블의 컬럼 값이 있어야 한다.
 - CHECK: 지정된 데이터만 입력
 - DEFAULT: 초기값 입력
