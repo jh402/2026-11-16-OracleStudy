@@ -8,7 +8,7 @@
 
 ```sql
 CREATE TABLE 테이블명(
-  속성이름 데이터타입
+  컬럼명 데이터타입
     [NULL|NOT NULL|UNIQUE|DEFAULT 기본값|CHECK 기본조건]
     [PRIMARY KEY 속성이름(들)]
     [FOREIGN KEY 속성이름 REFERENCES 테이블이름(속성이름)]
