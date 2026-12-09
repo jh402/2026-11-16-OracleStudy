@@ -37,7 +37,8 @@ CREATE TABLE 테이블명(
 
 **주의**<br>
 컬럼 한 개에 여러 개의 제약조건이 가능<br>
-한 개 테이블 안에서는 PRIMARY KEY는 한 개만 사용 가능
+한 개 테이블 안에서는 PRIMARY KEY는 한 개만 사용 가능<br>
+DEFAULT는 제약조건X
 
 ### CONSTRAINT
 CONSTRAINT를 사용하여 제약조건 이름을 지정
