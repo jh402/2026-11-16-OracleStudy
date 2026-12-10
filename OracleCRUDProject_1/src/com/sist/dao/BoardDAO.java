@@ -74,7 +74,6 @@ public class BoardDAO {
 				list.add(vo);
 			}
 			rs.close();
-			ps.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
@@ -94,7 +93,6 @@ public class BoardDAO {
 			total=rs.getInt(1);
 			
 			rs.close();
-			ps.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
@@ -151,13 +149,12 @@ public class BoardDAO {
 			vo.setRegdate(rs.getDate(5));
 			vo.setHit(rs.getInt(6));
 			
-			rs.close();ps.close();
+			rs.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
 			disConnection();
 		}
-		
 		return vo;
 	}
 	
@@ -179,7 +176,7 @@ public class BoardDAO {
 			vo.setSubject(rs.getString(3));
 			vo.setContent(rs.getString(4));
 			
-			rs.close();ps.close();
+			rs.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
@@ -215,7 +212,6 @@ public class BoardDAO {
 			}
 			
 			rs.close();
-			ps.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
@@ -244,6 +240,7 @@ public class BoardDAO {
 				ps.executeUpdate();
 				bCheck=true;
 			}
+			rs.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
 		}finally {
