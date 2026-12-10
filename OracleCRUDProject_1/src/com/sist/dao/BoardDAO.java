@@ -240,6 +240,7 @@ public class BoardDAO {
 				ps.executeUpdate();
 				bCheck=true;
 			}
+			
 			rs.close();
 		}catch(Exception ex) {
 			ex.printStackTrace();
