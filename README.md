@@ -1,4 +1,4 @@
-# 2026-11-16-OracleStudy
+# OracleStudy
 1. [데이터베이스](OracleStudy/데이터베이스.md)
 2. [SELECT문](OracleStudy/SELECT.md)
 3. [DML](OracleStudy/DML.md)
