@@ -13,9 +13,13 @@ public class JoinPanel extends JPanel implements ActionListener{
     JComboBox box;
     JPasswordField pf;
     ControllerPanel cp;
+    IdCheckForm icf;
+    PostFindForm pff;
     
-    public JoinPanel(ControllerPanel cp)
-    {
+    public JoinPanel(ControllerPanel cp){
+    	icf=new IdCheckForm(this);
+    	pff=new PostFindForm(this);
+    	
     	setLayout(null);
     	tLa=new JLabel("회원 가입",JLabel.CENTER);
     	tLa.setFont(new Font("맑은 고딕",Font.BOLD,35));
@@ -157,6 +161,16 @@ public class JoinPanel extends JPanel implements ActionListener{
 		if(e.getSource()==b4) {
 			cp.cardChange("HOME");
 		}
-		
+		else if(e.getSource()==b1) {
+			icf.tf.setText("");
+			icf.setVisible(true);
+		}
+		else if(e.getSource()==b2) {
+			pff.tf.setText("");
+			pff.setVisible(true);
+		}
+		else if(e.getSource()==b3) {
+			
+		}
 	}
 }
